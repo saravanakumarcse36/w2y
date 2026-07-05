@@ -1,0 +1,79 @@
+@use '../../../styles/tokens' as tokens;
+
+.base {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: tokens.$font-body;
+  font-weight: 600;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    opacity 0.15s ease;
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+
+  &:focus-visible {
+    outline: 2px solid tokens.$color-focus-ring;
+    outline-offset: 2px;
+  }
+}
+
+// Variants
+.variant-primary {
+  background-color: tokens.$color-ink;
+  color: tokens.$color-paper;
+
+  &:hover:not(:disabled) {
+    background-color: tokens.$color-ink-hover;
+  }
+}
+
+.variant-secondary {
+  background-color: tokens.$color-mango;
+  color: #fff;
+
+  &:hover:not(:disabled) {
+    background-color: tokens.$color-mango-dark;
+  }
+}
+
+.variant-danger {
+  background-color: tokens.$color-coral;
+  color: #fff;
+}
+
+.variant-ghost {
+  background-color: transparent;
+  color: tokens.$color-ink;
+  border-color: tokens.$color-line;
+}
+
+// Sizes — all meet the 44px minimum touch target at md/lg; sm is intended for dense desktop UI only.
+.size-sm {
+  padding: 6px 14px;
+  font-size: 13px;
+  min-height: 32px;
+}
+
+.size-md {
+  padding: 10px 20px;
+  font-size: 14px;
+  min-height: 44px;
+}
+
+.size-lg {
+  padding: 14px 28px;
+  font-size: 16px;
+  min-height: 52px;
+}
+
+.fullWidth {
+  width: 100%;
+}

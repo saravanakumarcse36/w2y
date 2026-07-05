@@ -1,0 +1,27 @@
+{
+  "nav": { "home": "Home", "search": "Search", "orders": "Orders", "account": "Account" },
+  "tabs": { "all": "For you", "food": "Food", "grocery": "Grocery", "electronics": "Electronics" },
+  "home": {
+    "headline": "Everything you need, one cart",
+    "subhead": "Food, groceries, and electronics — delivered to your saved home address"
+  },
+  "cart": {
+    "yourCart": "Your cart",
+    "itemTotal": "Item total",
+    "deliveryFees": "Delivery fees",
+    "total": "Total",
+    "savings": "You're saving",
+    "addToCart": "Add to cart",
+    "placeOrder": "Place order",
+    "empty": "Your cart is empty. Add a dish, a grocery item, or a product to get started."
+  },
+  "support": {
+    "helpTitle": "Help & Support",
+    "language": "Language",
+    "liveChat": "Live chat",
+    "callSupport": "Call support",
+    "emailSupport": "Email support",
+    "reportIssue": "Report an issue with your last order",
+    "faq": "Frequently asked questions"
+  }
+}

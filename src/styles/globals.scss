@@ -1,0 +1,60 @@
+@use './tokens' as tokens;
+
+:root {
+  --color-bg: #{tokens.$color-paper};
+  --color-surface: #{tokens.$color-card};
+  --color-text: #{tokens.$color-ink};
+  --color-text-muted: #{tokens.$color-muted};
+  --color-border: #{tokens.$color-line};
+  --color-accent: #{tokens.$color-mango};
+}
+
+[data-theme='dark'] {
+  --color-bg: #14171a;
+  --color-surface: #1e2225;
+  --color-text: #f2efe6;
+  --color-text-muted: #a39d8c;
+  --color-border: #33383c;
+  --color-accent: #ff9635;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: tokens.$font-body;
+}
+
+/* Respect reduced-motion preference (Accessibility requirement) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Skip navigation link — visually hidden until focused */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--color-accent);
+  color: #fff;
+  padding: 12px 16px;
+  z-index: 1000;
+
+  &:focus {
+    left: 8px;
+    top: 8px;
+  }
+}

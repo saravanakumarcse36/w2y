@@ -1,0 +1,41 @@
+// Design tokens — the single source of truth for color, type, and spacing.
+// Components import from here rather than hardcoding hex values, so a brand
+// refresh is a one-file change instead of a find-and-replace across the codebase.
+
+// Color
+$color-ink: #1c211d;
+$color-ink-hover: #2a2f2b;
+$color-paper: #f4efe3;
+$color-card: #ffffff;
+$color-mango: #e8791c;
+$color-mango-dark: #b85e12;
+$color-forest: #2b6e4f;
+$color-coral: #d9502f;
+$color-blueberry: #3b5b8c;
+$color-muted: #7a7568;
+$color-line: #e4ddcb;
+$color-focus-ring: #{$color-blueberry};
+
+// Typography
+$font-display: 'Fraunces', Georgia, serif;
+$font-body: 'Inter', system-ui, sans-serif;
+
+// Spacing scale (px) — use multiples of this rather than arbitrary values.
+$space-1: 4px;
+$space-2: 8px;
+$space-3: 12px;
+$space-4: 16px;
+$space-5: 20px;
+$space-6: 24px;
+$space-8: 32px;
+
+// Radii
+$radius-sm: 8px;
+$radius-md: 14px;
+$radius-lg: 20px;
+$radius-pill: 999px;
+
+// Breakpoints (px)
+$bp-tablet: 768px;
+$bp-desktop: 1024px;
+$bp-wide: 1440px;
